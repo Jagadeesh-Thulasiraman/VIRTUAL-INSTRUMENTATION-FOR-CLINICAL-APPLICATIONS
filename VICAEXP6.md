@@ -12,6 +12,7 @@ To find the maximum and minimum values (and their indices) from an array using L
 
 ##  Algorithm
 
+
 | Step | Description |
 |------|-------------|
 | 1 | Create a **Blank VI** in LabVIEW |
