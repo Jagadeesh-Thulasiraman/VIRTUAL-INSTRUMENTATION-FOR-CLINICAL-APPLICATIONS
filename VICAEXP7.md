@@ -10,7 +10,7 @@ To acquire and analyze an ECG signal using NI ELVIS Lab VIEW.
 
 ---
 
-##  Algorithm
+##  Algorithm 
 
 Procedure Without Express:
 1. Construct the basic block diagram for acquiring a signal without using express.
