@@ -10,7 +10,7 @@ To perform Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW.
 
 ---
 
-##  Algorithm
+##  Algorithm  
 
 | Step | Description |
 |------|-------------|
